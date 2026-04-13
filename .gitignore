@@ -1,0 +1,15 @@
+# Generated plot files (produced by 04_matplotlib_basics.py)
+plot_*.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# OS files
+.DS_Store
